@@ -8,4 +8,4 @@ ruff==0.12.9
 mypy==1.17.1
 openai==1.97.0
 psycopg[binary]==3.2.10
-slowapi==0.1.9
+slowapi==0.1.10
