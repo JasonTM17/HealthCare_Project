@@ -34,7 +34,7 @@
     "@emnapi/runtime": "^1.11.3",
     "@next/env": "16.3.3",
     "@playwright/test": "1.62.1",
-    "@types/node": "26.4.0",
+    "@types/node": "26.6.11",
     "@types/react": "19.2.18",
     "@types/react-dom": "19.2.5",
     "@types/sortablejs": "^1.15.9",
