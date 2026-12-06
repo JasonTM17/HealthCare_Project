@@ -1,5 +1,5 @@
 # Pin the builder manifest so a release can be rebuilt from the same toolchain.
-FROM maven:3.9.12-eclipse-temurin-21@sha256:c3c9d3ac4ce8431a3995c0318b8d390f448e693dd4fabc16e9b68d2e1f3d7b46 AS build
+FROM maven:3.10.0-eclipse-temurin-27@sha256:a83dca2f65c72ace081f55a63231adbd6d88741caa4fdc68f7d5c9e450d1070c AS build
 WORKDIR /app
 COPY pom.xml ./
 RUN --mount=type=cache,target=/root/.m2 \
