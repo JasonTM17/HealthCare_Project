@@ -1,5 +1,5 @@
 # Pin the Python runtime manifest for reproducible beta images.
-FROM python:3.12-slim@sha256:7a8b475003c4fe15a2cd4e55e5cfc2f3560bdc9333d624f24cdd6d4340fd7a17
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 WORKDIR /app
 ARG VCS_REF=unknown
 LABEL org.opencontainers.image.revision=${VCS_REF} \
